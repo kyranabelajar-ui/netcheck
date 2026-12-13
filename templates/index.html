@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NetCheck - Internet Speed Test</title>
+    <link rel="stylesheet" href="/static/css/style.css">
+</head>
+
+<body>
+
+    <h1>NetCheck</h1>
+    <h2>Internet Speed & Network Analyzer</h2>
+
+    <p>Ukur kualitas koneksi internet kamu.</p>
+
+    <button id="startTest">Mulai Pengujian</button>
+
+    <p id="status">Siap melakukan pengujian.</p>
+
+    <div class="results">
+
+        <div>
+            <h3>Download</h3>
+            <p><span id="download">-</span> Mbps</p>
+        </div>
+
+        <div>
+            <h3>Upload</h3>
+            <p><span id="upload">-</span> Mbps</p>
+        </div>
+
+        <div>
+            <h3>Ping</h3>
+            <p><span id="ping">-</span> ms</p>
+        </div>
+
+        <div>
+            <h3>Jitter</h3>
+            <p><span id="jitter">-</span> ms</p>
+        </div>
+
+    </div>
+
+    <script src="/static/js/speedtest.js"></script>
+
+</body>
+</html>
